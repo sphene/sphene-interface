@@ -1,0 +1,149 @@
+@use 'tailwind';
+
+img {
+  display: inline-block;
+}
+
+.vue-slider-dot {
+  width: 1rem !important;
+  height: 1rem !important;
+}
+
+.vue-slider-dot-handle {
+  border-width: 0.2rem !important;
+}
+
+.vue-slider-rail {
+  height: 0.4rem !important;
+  border-radius: 1rem !important;
+}
+
+input[type='text'], select, textarea, div.input-box {
+  background: rgba(13, 19, 26, 0.6);
+  font-size: 0.9rem;
+  padding-left: 0.3rem;
+
+  box-shadow: inset 0px 0.2rem 0.6rem -0.1rem #00000089; 
+}
+
+div.input-box {
+  min-height: 2.9rem;
+}
+
+input[type='checkbox'] {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+button {
+  height: 3rem;
+  border-radius: 0.4rem;
+  box-shadow: 0 0.1rem 0.6rem 0 rgba(0, 0, 0, 0.62);
+  font-weight: bold;
+
+  &:active {
+    box-shadow: none;
+  }
+}
+
+button.confirm {
+  background: rgb(120, 138, 80);
+  background: linear-gradient(180deg, rgba(120, 138, 80, 1) 0%, rgba(56, 72, 19, 1) 100%);
+  color: rgb(34, 53, 4);
+  text-shadow: -0.02rem 0.02rem 0.02rem rgba(255, 255, 255, 0.6);
+
+  &:hover {
+    background: rgb(99, 115, 65);
+    background: linear-gradient(180deg, rgba(99, 115, 65, 1) 0%, rgba(49, 64, 16, 1) 100%);
+  }
+}
+
+button.cancel {
+  background: rgb(209, 100, 100);
+  background: linear-gradient(180deg, rgba(209, 100, 100, 1) 0%, rgba(137, 36, 36, 1) 100%);
+  color: rgb(112, 20, 20);
+  text-shadow: -0.02rem 0.02rem 0.02rem rgba(255, 255, 255, 0.6);
+
+  &:hover {
+    background: rgb(181, 87, 87);
+    background: linear-gradient(180deg, rgba(181, 87, 87, 1) 0%, rgba(105, 26, 26, 1) 100%);
+  }
+}
+
+button.active {
+  // Change brightness of button
+  filter: brightness(1.5);
+}
+
+::-webkit-scrollbar {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(30, 44, 59, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(21, 29, 38, 0.8);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(21, 29, 38, 1);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: rgba(21, 29, 38, 1);
+}
+
+::-webkit-scrollbar-thumb:window-inactive {
+  background: rgba(21, 29, 38, 0.8);
+}
+
+::-webkit-scrollbar-corner {
+  background: rgba(30, 44, 59, 0.8);
+}
+
+::-webkit-resizer {
+  background: rgba(21, 29, 38, 0.8);
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+::-webkit-scrollbar-button:vertical:start:decrement,
+::-webkit-scrollbar-button:vertical:end:increment {
+  display: block;
+}
+
+::-webkit-scrollbar-button:horizontal:start:decrement,
+::-webkit-scrollbar-button:horizontal:end:increment {
+  display: block;
+}
+
+::-webkit-scrollbar-button:vertical:start:decrement {
+  background: rgba(30, 44, 59, 0.8);
+}
+
+::-webkit-scrollbar-button:vertical:end:increment {
+  background: rgba(30, 44, 59, 0.8);
+}
+
+::-webkit-scrollbar-button:horizontal:start:decrement {
+  background: rgba(30, 44, 59, 0.8);
+}
+
+::-webkit-scrollbar-button:horizontal:end:increment {
+  background: rgba(30, 44, 59, 0.8);
+}
+
+::-webkit-scrollbar-button:vertical:start:decrement:hover,
+::-webkit-scrollbar-button:vertical:end:increment:hover {
+  background: rgba(21, 29, 38, 1);
+}
+
+::-webkit-scrollbar-button:horizontal:start:decrement:hover,
+::-webkit-scrollbar-button:horizontal:end:increment:hover {
+  background: rgba(21, 29, 38, 1);
+}

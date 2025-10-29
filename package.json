@@ -1,0 +1,56 @@
+{
+  "name": "@sphene/interface",
+  "version": "1.0.0-alpha",
+  "private": true,
+  "description": "Sphene in-game interface",
+  "author": "Sphene",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build --modern",
+    "lint": "vue-cli-service lint",
+    "generate": "mta-meta-builder --source-dir=./dist --output-dir=./build --name=\"Sphene Interface\" --author=Sphene"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^6.3.0",
+    "@fortawesome/free-brands-svg-icons": "^6.3.0",
+    "@fortawesome/free-regular-svg-icons": "^6.3.0",
+    "@fortawesome/free-solid-svg-icons": "^6.3.0",
+    "@fortawesome/vue-fontawesome": "^3.0.3",
+    "axios": "^1.3.4",
+    "core-js": "^3.29.0",
+    "floating-vue": "^5.2.2",
+    "lightvue": "^1.5.1",
+    "tailwindcss": "^3.4.1",
+    "vue": "^3.2.47",
+    "vue-router": "^4.1.6",
+    "vue-slider-component": "^4.0.0-beta.5",
+    "vue-spinner": "^1.0.4",
+    "vue3-autocounter": "^1.0.6",
+    "vue3-moveable": "^0.18.1",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "@vue/cli-plugin-eslint": "^5.0.8",
+    "@vue/cli-plugin-router": "^5.0.8",
+    "@vue/cli-plugin-vuex": "^5.0.8",
+    "@vue/cli-service": "^5.0.8",
+    "@vue/compiler-sfc": "^3.2.47",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^8.35.0",
+    "eslint-plugin-vue": "^9.9.0",
+    "postcss": "^8.4.21",
+    "sass": "^1.58.3",
+    "sass-loader": "^13.2.0",
+    "mta-meta-builder": "git+ssh://git@github.com:sphene/mta-meta-builder.git#main"
+  },
+  "bugs": {
+    "url": "https://github.com/sphene/interface/issues"
+  },
+  "homepage": "https://github.com/sphene/interface#readme",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sphene/interface.git"
+  }
+}
